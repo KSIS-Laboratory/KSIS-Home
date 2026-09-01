@@ -712,7 +712,7 @@ a {
   align-self: start;
   color: var(--blue);
   font-family: var(--font-geist-mono), monospace;
-  font-size: 0.85rem;
+  font-size: 3.4rem;
   font-weight: 700;
 }
 
@@ -862,7 +862,7 @@ a {
 }
 
 .publication-year {
-  font-size: 0.85rem;
+  font-size: 3.4rem;
 }
 
 .publication-copy h3 {
