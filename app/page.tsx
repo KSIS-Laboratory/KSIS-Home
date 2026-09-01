@@ -50,6 +50,15 @@ const ongoingProjects = [
     tags: ['Knowledge graphs', 'Representation learning', 'Knowledge discovery'],
     externalLink: null,
   },
+  {
+    number: 'P04',
+    status: 'Ongoing · Funded research',
+    title: 'Machine Learning Detection of Gunshot Residue Particles',
+    description:
+      'Machine learning methods for detecting and classifying gunshot residue particles, funded by Chedi-iTech and the Forensic Institute.',
+    tags: ['Forensic science', 'Machine learning', 'Particle detection'],
+    externalLink: null,
+  },
 ];
 
 // Add another object here whenever a new member profile is ready.
