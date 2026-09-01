@@ -167,7 +167,7 @@ export default function Home() {
           <a href="#publications">Publications</a>
           <a href="#teaching">Teaching</a>
         </nav>
-        <a className="header-contact" href="mailto:tanaboon.to@ku.ac.th">
+        <a className="header-contact" href="mailto:tanaboon.to@ku.th">
           Contact <ArrowUpRight size={14} aria-hidden="true" />
         </a>
       </header>
@@ -223,7 +223,7 @@ export default function Home() {
 
       <section className="section people-section" id="people">
         <div className="section-heading people-heading">
-          <p className="eyebrow">People</p>
+          <p className="eyebrow section-eyebrow">People</p>
           <h2>People behind the systems.</h2>
           <p>
             A growing team exploring spatial intelligence through graphics, vision,
@@ -268,7 +268,7 @@ export default function Home() {
                       {link.label} <ExternalLink size={13} aria-hidden="true" />
                     </a>
                   ))}
-                  <a href="mailto:tanaboon.to@ku.ac.th">
+                  <a href="mailto:tanaboon.to@ku.th">
                     Email <ArrowUpRight size={13} aria-hidden="true" />
                   </a>
                 </div>
@@ -292,7 +292,7 @@ export default function Home() {
 
       <section className="section research-section" id="projects">
         <div className="section-heading">
-          <p className="eyebrow">Ongoing projects</p>
+          <p className="eyebrow section-eyebrow">Ongoing projects</p>
           <h2>Current directions in spatial intelligence.</h2>
           <p>
             These project cards are designed as a growing record—new work can be
@@ -337,7 +337,7 @@ export default function Home() {
       <section className="section publications-section" id="publications">
         <div className="section-heading publications-heading">
           <div>
-            <p className="eyebrow">Selected publications</p>
+            <p className="eyebrow section-eyebrow">Selected publications</p>
             <h2>Ideas in print.</h2>
           </div>
           <div className="profile-links">
@@ -382,7 +382,7 @@ export default function Home() {
 
       <section className="section teaching-section" id="teaching">
         <div className="section-heading teaching-heading">
-          <p className="eyebrow">Teaching</p>
+          <p className="eyebrow section-eyebrow">Teaching</p>
           <h2>From first ray to final image.</h2>
           <p>
             Course materials connect rendering theory with practical, visual
@@ -434,9 +434,9 @@ export default function Home() {
           material capture, neural rendering, research collaboration, and student
           projects.
         </p>
-        <a className="contact-button" href="mailto:tanaboon.to@ku.ac.th">
+        <a className="contact-button" href="mailto:tanaboon.to@ku.th">
           <Mail size={18} aria-hidden="true" />
-          tanaboon.to@ku.ac.th
+          tanaboon.to@ku.th
           <ArrowUpRight size={16} aria-hidden="true" />
         </a>
       </section>

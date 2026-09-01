@@ -243,6 +243,10 @@ a {
   text-transform: uppercase;
 }
 
+.section-eyebrow {
+  font-size: 2.76rem;
+}
+
 .status-dot {
   width: 8px;
   height: 8px;
