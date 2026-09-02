@@ -1,13 +1,10 @@
 import {
   ArrowDownRight,
   ArrowUpRight,
-  BookOpen,
   ExternalLink,
   GraduationCap,
   Mail,
   MapPin,
-  Orbit,
-  Plus,
   Sparkles,
   Users,
 } from 'lucide-react';
@@ -215,16 +212,14 @@ export default function Home() {
           </div>
         </div>
         <div className="hero-meta">
-          <span>Led by Dr. Tanaboon Tongbuasirilai</span>
-          <span>Department of Computer Science</span>
-          <span>Kasetsart University · Bangkok</span>
+          <span>Dr. Tanaboon Tongbuasirilai · Principal Investigator</span>
+          <span>Department of Computer Science · Kasetsart University · Bangkok</span>
         </div>
       </section>
 
       <section className="section people-section" id="people">
         <div className="section-heading people-heading">
-          <p className="eyebrow section-eyebrow">People</p>
-          <h2>People behind the systems.</h2>
+          <h2 className="section-title">People</h2>
           <p>
             A growing team exploring spatial intelligence through graphics, vision,
             and learning.
@@ -275,35 +270,18 @@ export default function Home() {
               </div>
             </article>
           ))}
-
-          <article className="team-placeholder">
-            <div className="placeholder-icon" aria-hidden="true">
-              <Plus size={25} />
-            </div>
-            <p className="eyebrow">Team roster</p>
-            <h3>More profiles can grow with the lab.</h3>
-            <p>
-              Student, research-assistant, and collaborator profiles are ready to be
-              added here when names, roles, and photos are available.
-            </p>
-          </article>
         </div>
       </section>
 
       <section className="section research-section" id="projects">
         <div className="section-heading">
-          <p className="eyebrow section-eyebrow">Ongoing projects</p>
-          <h2>Current directions in spatial intelligence.</h2>
-          <p>
-            These project cards are designed as a growing record—new work can be
-            added without changing the page structure.
-          </p>
+          <h2 className="section-title">Ongoing projects</h2>
         </div>
         <div className="research-list">
           {ongoingProjects.map((project) => (
             <article className="research-card" key={project.number}>
               <div className="research-number">{project.number}</div>
-              <div>
+              <div className="project-main">
                 <div className="project-status">
                   <span />
                   {project.status}
@@ -316,19 +294,19 @@ export default function Home() {
                   <span key={tag}>{tag}</span>
                 ))}
               </div>
-              {project.externalLink ? (
-                <a
-                  className="project-source"
-                  href={project.externalLink.href}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  {project.externalLink.label}
-                  <ArrowUpRight size={15} aria-hidden="true" />
-                </a>
-              ) : (
-                <Orbit size={24} strokeWidth={1.4} aria-hidden="true" />
-              )}
+              <div className="project-action">
+                {project.externalLink ? (
+                  <a
+                    className="project-source"
+                    href={project.externalLink.href}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {project.externalLink.label}
+                    <ArrowUpRight size={15} aria-hidden="true" />
+                  </a>
+                ) : null}
+              </div>
             </article>
           ))}
         </div>
@@ -336,10 +314,7 @@ export default function Home() {
 
       <section className="section publications-section" id="publications">
         <div className="section-heading publications-heading">
-          <div>
-            <p className="eyebrow section-eyebrow">Selected publications</p>
-            <h2>Ideas in print.</h2>
-          </div>
+          <h2 className="section-title">Selected publications</h2>
           <div className="profile-links">
             {profileLinks.map((profile) => (
               <a
@@ -374,16 +349,11 @@ export default function Home() {
             </a>
           ))}
         </div>
-        <p className="publication-note">
-          For the complete and most current record, visit the linked ORCID and
-          Google Scholar profiles.
-        </p>
       </section>
 
       <section className="section teaching-section" id="teaching">
         <div className="section-heading teaching-heading">
-          <p className="eyebrow section-eyebrow">Teaching</p>
-          <h2>From first ray to final image.</h2>
+          <h2 className="section-title">Teaching</h2>
           <p>
             Course materials connect rendering theory with practical, visual
             experimentation.
@@ -418,10 +388,6 @@ export default function Home() {
             </span>
           </div>
         </a>
-        <div className="teaching-note">
-          <BookOpen size={18} aria-hidden="true" />
-          Additional course pages can be added here as they are published.
-        </div>
       </section>
 
       <section className="contact-section" id="contact">

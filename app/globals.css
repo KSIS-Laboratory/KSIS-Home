@@ -243,13 +243,19 @@ a {
   text-transform: uppercase;
 }
 
-.section-eyebrow {
-  font-size: 2.76rem;
+.hero-kicker {
+  max-width: 840px;
+  font-size: clamp(1.2rem, 2.25vw, 2rem);
+  font-weight: 720;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  text-transform: none;
 }
 
 .status-dot {
-  width: 8px;
-  height: 8px;
+  flex: 0 0 auto;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background: var(--signal);
   box-shadow: 0 0 0 4px rgba(181, 242, 55, 0.22);
@@ -266,10 +272,10 @@ a {
 .hero-copy h1 {
   max-width: 930px;
   margin: 0;
-  font-size: clamp(3.7rem, 7.2vw, 7.8rem);
+  font-size: clamp(1.85rem, 3.6vw, 3.9rem);
   font-weight: 570;
-  letter-spacing: -0.076em;
-  line-height: 0.85;
+  letter-spacing: -0.055em;
+  line-height: 0.95;
 }
 
 .hero-copy h1 span {
@@ -451,7 +457,7 @@ a {
 }
 
 .section {
-  padding: 112px 4vw;
+  padding: 104px 4vw;
   border-bottom: 1px solid var(--line);
 }
 
@@ -459,24 +465,20 @@ a {
   display: grid;
   grid-template-columns: 1.4fr 0.6fr;
   align-items: end;
-  gap: 7vw;
-  margin-bottom: 58px;
+  gap: 32px 7vw;
+  margin-bottom: 52px;
 }
 
-.section-heading .eyebrow {
-  grid-column: 1 / -1;
-}
-
-.section-heading h2 {
+.section-title {
   max-width: 750px;
   margin: 0;
-  font-size: clamp(2.5rem, 4.8vw, 5.4rem);
-  font-weight: 580;
-  letter-spacing: -0.06em;
-  line-height: 0.96;
+  font-size: 2.76rem;
+  font-weight: 680;
+  letter-spacing: -0.045em;
+  line-height: 1;
 }
 
-.section-heading > p:not(.eyebrow) {
+.section-heading > p {
   max-width: 430px;
   margin: 0;
   color: var(--ink-soft);
@@ -490,9 +492,7 @@ a {
 
 .team-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(280px, 0.45fr);
-  align-items: stretch;
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .profile-card {
@@ -577,7 +577,7 @@ a {
   align-items: center;
   gap: 8px;
   font-family: var(--font-geist-mono), monospace;
-  font-size: 0.66rem;
+  font-size: 0.72rem;
   font-weight: 660;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -585,6 +585,13 @@ a {
 
 .profile-role {
   color: var(--blue);
+  font-size: clamp(0.9rem, 1.1vw, 1.05rem);
+  letter-spacing: 0.025em;
+}
+
+.profile-role svg {
+  width: 18px;
+  height: 18px;
 }
 
 .profile-copy h3 {
@@ -652,58 +659,17 @@ a {
   font-weight: 720;
 }
 
-.team-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  min-height: 540px;
-  padding: 34px;
-  border: 1px dashed rgba(29, 33, 48, 0.48);
-  background: rgba(245, 242, 233, 0.35);
-}
-
-.placeholder-icon {
-  display: grid;
-  place-items: center;
-  width: 54px;
-  height: 54px;
-  margin-bottom: auto;
-  border: 1px solid var(--ink);
-  border-radius: 50%;
-  background: var(--signal);
-}
-
-.team-placeholder .eyebrow {
-  margin-bottom: 18px;
-}
-
-.team-placeholder h3 {
-  margin: 0;
-  font-size: clamp(1.65rem, 2.8vw, 2.7rem);
-  font-weight: 580;
-  letter-spacing: -0.055em;
-  line-height: 1.02;
-}
-
-.team-placeholder > p:last-child {
-  margin: 22px 0 0;
-  color: var(--ink-soft);
-  font-size: 0.82rem;
-  line-height: 1.58;
-}
-
 .research-list {
   border-top: 1px solid var(--ink);
 }
 
 .research-card {
   display: grid;
-  grid-template-columns: 0.15fr 0.42fr 0.35fr auto;
-  align-items: center;
-  gap: 28px;
-  min-height: 168px;
-  padding: 28px 18px 28px 0;
+  grid-template-columns: clamp(110px, 10vw, 148px) minmax(0, 1fr) minmax(220px, 0.58fr) 92px;
+  align-items: start;
+  gap: 32px;
+  min-height: 190px;
+  padding: 32px 0;
   border-bottom: 1px solid var(--line);
   transition: background 180ms ease;
 }
@@ -713,11 +679,12 @@ a {
 }
 
 .research-number {
-  align-self: start;
   color: var(--blue);
   font-family: var(--font-geist-mono), monospace;
   font-size: 3.4rem;
   font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 0.92;
 }
 
 .research-card h3 {
@@ -725,6 +692,7 @@ a {
   font-size: clamp(1.3rem, 2vw, 2rem);
   font-weight: 620;
   letter-spacing: -0.035em;
+  line-height: 1.15;
 }
 
 .project-status {
@@ -759,7 +727,9 @@ a {
 .tag-list {
   display: flex;
   flex-wrap: wrap;
+  align-content: flex-start;
   gap: 7px;
+  padding-top: 25px;
 }
 
 .tag-list span {
@@ -791,26 +761,24 @@ a {
   color: var(--paper);
 }
 
+.project-action {
+  display: flex;
+  justify-content: flex-end;
+  min-height: 36px;
+  padding-top: 23px;
+}
+
 .publications-section {
   background: var(--ink);
   color: #f7f3e9;
 }
 
-.publications-section .eyebrow,
-.publications-section .publication-note {
-  color: rgba(247, 243, 233, 0.58);
+.publications-section .section-title {
+  color: #f7f3e9;
 }
 
 .publications-heading {
   grid-template-columns: 1fr 1fr;
-}
-
-.publications-heading > div:first-of-type {
-  display: contents;
-}
-
-.publications-heading h2 {
-  grid-column: 1;
 }
 
 .profile-links {
@@ -841,10 +809,11 @@ a {
 
 .publication-row {
   display: grid;
-  grid-template-columns: 0.14fr 1fr auto;
+  grid-template-columns: clamp(116px, 10vw, 150px) minmax(0, 1fr) 24px;
   align-items: start;
-  gap: 28px;
-  padding: 30px 0;
+  gap: 32px;
+  min-height: 190px;
+  padding: 34px 0;
   border-bottom: 1px solid rgba(247, 243, 233, 0.16);
   transition:
     padding 180ms ease,
@@ -867,6 +836,8 @@ a {
 
 .publication-year {
   font-size: 3.4rem;
+  letter-spacing: -0.06em;
+  line-height: 0.92;
 }
 
 .publication-copy h3 {
@@ -885,9 +856,8 @@ a {
   line-height: 1.5;
 }
 
-.publication-note {
-  margin: 24px 0 0;
-  font-size: 0.74rem;
+.publication-row > svg {
+  margin-top: 3px;
 }
 
 .teaching-section {
@@ -901,11 +871,7 @@ a {
   margin: 0;
 }
 
-.teaching-heading .eyebrow {
-  margin-bottom: 22px;
-}
-
-.teaching-heading h2 {
+.teaching-heading .section-title {
   margin-bottom: 24px;
 }
 
@@ -1041,15 +1007,6 @@ a {
   font-weight: 750;
 }
 
-.teaching-note {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  grid-column: 2;
-  color: var(--ink-soft);
-  font-size: 0.74rem;
-}
-
 .contact-section {
   display: grid;
   grid-template-columns: 1fr 0.75fr auto;
@@ -1145,16 +1102,18 @@ footer p:last-child {
     grid-template-columns: 1fr;
   }
 
-  .team-placeholder {
-    min-height: 320px;
-  }
-
   .research-card {
-    grid-template-columns: 0.12fr 1fr auto;
+    grid-template-columns: 96px minmax(0, 1fr) minmax(180px, 0.45fr);
   }
 
   .research-card .tag-list {
     grid-column: 2;
+    padding-top: 0;
+  }
+
+  .project-action {
+    grid-row: 1;
+    grid-column: 3;
   }
 
   .teaching-section {
@@ -1163,10 +1122,6 @@ footer p:last-child {
 
   .teaching-heading {
     margin-bottom: 10px;
-  }
-
-  .teaching-note {
-    grid-column: 1;
   }
 
   .contact-section {
@@ -1203,7 +1158,7 @@ footer p:last-child {
   }
 
   .hero-copy h1 {
-    font-size: clamp(3.15rem, 16vw, 5rem);
+    font-size: clamp(1.575rem, 8vw, 2.5rem);
   }
 
   .hero-actions {
@@ -1234,12 +1189,10 @@ footer p:last-child {
   .section-heading,
   .publications-heading {
     grid-template-columns: 1fr;
-    gap: 26px;
-    margin-bottom: 42px;
+    gap: 24px;
+    margin-bottom: 40px;
   }
 
-  .section-heading .eyebrow,
-  .publications-heading h2,
   .profile-links {
     grid-column: 1;
   }
@@ -1258,27 +1211,51 @@ footer p:last-child {
     padding: 34px 26px 42px;
   }
 
-  .team-placeholder {
-    min-height: 310px;
-    padding: 26px;
+  .research-card {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 20px 14px;
+    min-height: 0;
+    padding: 30px 0;
   }
 
-  .research-card {
-    grid-template-columns: 36px 1fr auto;
-    gap: 16px;
-    padding-right: 4px;
+  .research-number {
+    grid-column: 1 / -1;
+  }
+
+  .project-main {
+    grid-column: 1 / -1;
   }
 
   .research-card .tag-list {
-    grid-column: 2 / -1;
+    grid-column: 1;
+  }
+
+  .project-action {
+    grid-row: auto;
+    grid-column: 2;
+    align-self: end;
+    min-height: 0;
+    padding-top: 0;
   }
 
   .publication-row {
-    grid-template-columns: 50px 1fr auto;
-    gap: 12px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 20px 14px;
+    min-height: 0;
+    padding: 30px 0;
+  }
+
+  .publication-year {
+    grid-column: 1 / -1;
+  }
+
+  .publication-copy {
+    grid-column: 1;
   }
 
   .publication-row > svg {
+    grid-row: 2;
+    grid-column: 2;
     width: 17px;
   }
 
